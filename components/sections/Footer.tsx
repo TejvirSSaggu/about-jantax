@@ -55,7 +55,7 @@ export function Footer() {
         </div>
       </div>
       <div className="max-w-7xl mx-auto font-mono text-[10px] uppercase tracking-[0.2em] text-white/30 mt-10">
-        © 2026 JantaX · All rights reserved
+        © JantaX · All rights reserved
       </div>
       <style>{`.footer-link { display:block; color:rgba(255,255,255,0.55); margin-top: 0.5rem; } .footer-link:hover { color: #e06cb0; }`}</style>
     </footer>
